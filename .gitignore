@@ -1,0 +1,10 @@
+# cli2 (sofia-v-guerrero) local ignores
+__pycache__/
+.venv/
+*.pyc
+.cache/
+Thumbs.db
+.pytest_cache/
+.DS_Store
+*.swp
+.env.*.local
